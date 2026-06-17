@@ -26,3 +26,5 @@ autalizar todos, se não quiser é so usar | git add 'Nome do Arquivo' |
 
 git commit : ele é para registrar as mudanças feitas no seu codigo para o git hub.
 uma pratica boa é , antes de usar esse comando adicionar na frente dele o | -m "(aqui voce escreve sua mudança)" |
+
+git log : ele ve o historico de commits
