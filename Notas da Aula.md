@@ -22,6 +22,7 @@ comandos usados nessa parte da aula:
  é preciso usar esse comando. 
 
 git add . : apos realizar as mudanças no codigo, para adicionar, você deve usa-lo para
-autalizar todos, se não quiser é so usar | git add 'Nome do Arquivo'
+autalizar todos, se não quiser é so usar | git add 'Nome do Arquivo' |
 
 git commit : ele é para registrar as mudanças feitas no seu codigo para o git hub.
+uma pratica boa é , antes de usar esse comando adicionar na frente dele o | -m "(aqui voce escreve sua mudança)" |
